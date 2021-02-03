@@ -1,5 +1,5 @@
 Home
-* Overview
+* [Overview](https://github.com/MrBurdy/More-Machinery-Features/wiki)
 * Installation
 * Update Logs
 
