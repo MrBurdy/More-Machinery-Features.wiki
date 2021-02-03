@@ -4,7 +4,7 @@
 * [Update Logs](https://github.com/MrBurdy/More-Machinery-Features/wiki/Update-Logs)
 
 ### **Getting Started**
-* Advanced Crafting Table
+* [Advanced Crafting Table](https://github.com/MrBurdy/More-Machinery-Features/wiki/Advanced-Crafting-Table)
 * Recipe book
 
 ### **Machinery**
