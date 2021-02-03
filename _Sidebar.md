@@ -1,8 +1,8 @@
-Home
+**Home**
 * [Overview](https://github.com/MrBurdy/More-Machinery-Features/wiki)
 * Installation
 * Update Logs
 
-Getting Started
+**Getting Started**
 * Advanced Crafting Table
 * Recipe book
