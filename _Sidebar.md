@@ -1,5 +1,5 @@
 ### **Home**
-* [Overview](https://github.com/MrBurdy/More-Machinery-Features/wiki/Overview)
+* [Overview](https://github.com/MrBurdy/More-Machinery-Features/wiki)
 * [Installation](https://github.com/MrBurdy/More-Machinery-Features/wiki/Installation)
 * [Update Logs](https://github.com/MrBurdy/More-Machinery-Features/wiki/Update-Logs)
 
