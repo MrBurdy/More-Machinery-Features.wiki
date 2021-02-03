@@ -1,5 +1,7 @@
 # **Update Logs**
 
+You will find here all versions, from the most modern to the most prehistoric.
+
 ## Update 1.4:
 * 
 
