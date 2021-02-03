@@ -35,7 +35,7 @@
 * Wolf upgrades
 
 ### **Structures**
-* Floating island
+* Floating Island
 
 ### **Dimensions**
 * Void Storage
@@ -45,13 +45,13 @@
 * Endless Dungeon
 
 ### **Minecraft improvements**
-* Customizable armor stand
+* Customizable Armor Stand
 * New recipes
 * Loot modification
-* Spawner silk touch
+* Spawner and Silk Touch
 * Horse statics are now visible
 * Villagers have names
-* Death message show coordinates
+* New death message show coordinates
 * Number of bees and the quantity of honey displayed when retrieving hives or nests
 
 ### **Miscellaneous**
