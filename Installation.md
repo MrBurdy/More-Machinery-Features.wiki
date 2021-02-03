@@ -1,4 +1,4 @@
-1. Download the latest version of the [Datapack](https://www.curseforge.com/minecraft/customization/more-machinery-features) and [Resource Pack](https://www.curseforge.com/minecraft/texture-packs/more-machinery-features-ressource-pack).
+1. Download the latest version of the [Datapack](https://www.curseforge.com/minecraft/customization/more-machinery-features) and the [Resource Pack](https://www.curseforge.com/minecraft/texture-packs/more-machinery-features-ressource-pack).
 
 2. Resource Pack:
 Copy the file.
