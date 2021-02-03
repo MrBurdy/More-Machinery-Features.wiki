@@ -5,7 +5,7 @@
 
 ### **Getting Started**
 * [Advanced Crafting Table](https://github.com/MrBurdy/More-Machinery-Features/wiki/Advanced-Crafting-Table)
-* Recipe book
+* [Recipe book](https://github.com/MrBurdy/More-Machinery-Features/wiki/Recipe-book)
 
 ### **Machinery**
 * Automatic Factory Farm
