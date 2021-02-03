@@ -9,7 +9,7 @@
 
 ### **Machinery**
 * [Automatic Factory Farm](https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Factory-Farm)
-* Quarry
+* [Quarry](https://github.com/MrBurdy/More-Machinery-Features/wiki/Quarry)
 * Automatic Tree Farm
 * Auto-feeder
 * Killer
