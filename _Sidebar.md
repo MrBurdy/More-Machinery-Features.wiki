@@ -32,6 +32,7 @@
 * Aid
 * Ender-bowman
 * Wandering Miner
+* Wolf upgrades
 
 ### **Structures**
 * Floating island
@@ -42,3 +43,20 @@
 * Hunting
 * Sea World
 * Endless Dungeon
+
+### **Minecraft improvements**
+* Customizable armor stand
+* New recipes
+* Loot modification
+* Spawner silk touch
+* Horse statics are now visible
+* Villagers have names
+* Death message show coordinates
+* Number of bees and the quantity of honey displayed when retrieving hives or nests
+
+### **Miscellaneous**
+* Trapped Barrel
+* Ancient Scroll
+* Enchant Reducer
+* Experience bush
+* Tools can be dyed
