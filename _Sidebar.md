@@ -6,3 +6,11 @@
 **Getting Started**
 * Advanced Crafting Table
 * Recipe book
+
+**Machinery**
+
+**Mobs**
+
+**Structures**
+
+**Dimensions**
