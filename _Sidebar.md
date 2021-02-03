@@ -8,7 +8,7 @@
 * [Recipe book](https://github.com/MrBurdy/More-Machinery-Features/wiki/Recipe-book)
 
 ### **Machinery**
-* Automatic Factory Farm
+* [Automatic Factory Farm](https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Factory-Farm)
 * Quarry
 * Automatic Tree Farm
 * Auto-feeder
