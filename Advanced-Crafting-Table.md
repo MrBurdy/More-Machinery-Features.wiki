@@ -1,4 +1,4 @@
-<h1 align="center">Advanced Crafting Table</h1>
+<h2 align="center">Advanced Crafting Table</h2>
 <p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/18/38/4p7a.png"></p>
 <p align="center"> The Advanced Crafting Table is the workbench you will use to build your machines. </p>
 
