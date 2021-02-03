@@ -22,8 +22,8 @@ You will find here all versions, from the most modern to the most prehistoric.
 * Adding dimension: Hunting
 * Adding dimension: Sea World
 * Adding 50 new effects for the Trapped Chest (100 in total)
+* Fixed a bug: you can place Quarry, Automatic Factory Farm, Automatic Tree Farm in the dimension: Void Storage.
 
-Fixed a bug: you can place Quarry, Automatic Factory Farm, Automatic Tree Farm in the dimension: Void Storage.
 ## Update 1.2.1: (August 15, 2020)
 * Adding the command: ‹ /function more_machinery_and_features:giveall › to give all the machines.
 * Modification of the Automatic Factory Farm: you can use any hoe to consult and change the settings.
