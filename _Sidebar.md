@@ -1,16 +1,44 @@
-**Home**
+### **Home**
 * [Overview](https://github.com/MrBurdy/More-Machinery-Features/wiki)
 * [Installation](https://github.com/MrBurdy/More-Machinery-Features/wiki/Installation)
 * [Update Logs](https://github.com/MrBurdy/More-Machinery-Features/wiki/Update-Logs)
 
-**Getting Started**
+### **Getting Started**
 * Advanced Crafting Table
 * Recipe book
 
-**Machinery**
+### **Machinery**
+* Automatic Factory Farm
+* Quarry
+* Automatic Tree Farm
+* Auto-feeder
+* Killer
+* Automatic Fish Farm
+* Forges
+* Teleporter
+* Storage Drawers
+* Mob Catcher
+* Elevator
+* Mob Filter
+* Submarine
+* Fluid Tank
+* Redstone Transmitter
+* Digital Quarry
 
-**Mobs**
+### **Mobs**
+* Pet Spider
+* Recruiter
+* Malignant
+* Aid
+* Ender-bowman
+* Wandering Miner
 
-**Structures**
+### **Structures**
+* Floating island
 
-**Dimensions**
+### **Dimensions**
+* Void Storage
+* Mining
+* Hunting
+* Sea World
+* Endless Dungeon
