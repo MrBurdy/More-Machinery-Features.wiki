@@ -1,2 +1,0 @@
-<p font-size="large">test </p>
-<p align="center"><img width="800" height="350" src="https://www.zupimages.net/up/18/38/4p7a.png"></p>
