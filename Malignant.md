@@ -5,4 +5,4 @@ This skeleton will surprised you, it may seem quite ordinary from a distance, bu
 
 * Spawn: 5% chance to replace a skeleton
 * Health points: 23
-* Drops: Rotten Flesh, clay according to its remaining stock, stick, gold ingot
+* Drops: his equipment, bone, arrow, leather.
