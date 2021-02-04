@@ -12,7 +12,7 @@
 * [Quarry](https://github.com/MrBurdy/More-Machinery-Features/wiki/Quarry)
 * [Automatic Tree Farm](https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Tree-Farm)
 * [Auto-feeder](https://github.com/MrBurdy/More-Machinery-Features/wiki/Auto-feeder)
-* Killer
+* [Killer](https://github.com/MrBurdy/More-Machinery-Features/wiki/Killer)
 * Automatic Fish Farm
 * Forges
 * Teleporter
