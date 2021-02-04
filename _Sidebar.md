@@ -45,14 +45,14 @@
 * Endless Dungeon
 
 ### **Minecraft improvements**
-* Customizable Armor Stand
-* New recipes
-* Loot modification
-* Spawner and Silk Touch
-* Horse statics are now visible
-* Villagers have names
-* New death message show coordinates
-* Number of bees and the quantity of honey displayed when retrieving hives or nests
+* [Customizable Armor Stand](https://github.com/MrBurdy/More-Machinery-Features/wiki/Customizable-Armor-Stand)
+* [New recipes](https://github.com/MrBurdy/More-Machinery-Features/wiki/New-recipes)
+* [Loot modification](https://github.com/MrBurdy/More-Machinery-Features/wiki/Loot-modification)
+* [Spawner and Silk Touch](https://github.com/MrBurdy/More-Machinery-Features/wiki/Spawner-and-Silk-Touch)
+* [Horse statics are now visible](https://github.com/MrBurdy/More-Machinery-Features/wiki/Horse-statics)
+* [Villagers have names](https://github.com/MrBurdy/More-Machinery-Features/wiki/Villagers-names)
+* [New death message show coordinates](https://github.com/MrBurdy/More-Machinery-Features/wiki/death-message)
+* [Number of bees and the quantity of honey displayed when retrieving hives or nests](https://github.com/MrBurdy/More-Machinery-Features/wiki/honey_quantity)
 
 ### **Miscellaneous**
 * Trapped Barrel
