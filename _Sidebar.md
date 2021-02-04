@@ -26,7 +26,7 @@
 * Digital Quarry
 
 ### **Mobs**
-* Pet Spider
+* Tamed spider
 * Recruiter
 * Malignant
 * Aid
