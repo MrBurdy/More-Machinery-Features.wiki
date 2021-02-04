@@ -26,7 +26,7 @@
 * Digital Quarry
 
 ### **Mobs**
-* Tamed spider
+* [Tamed spider](https://github.com/MrBurdy/More-Machinery-Features/wiki/Tamed-spider)
 * Recruiter
 * Malignant
 * Aid
