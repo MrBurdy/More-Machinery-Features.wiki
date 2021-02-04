@@ -1,6 +1,6 @@
 <h2 align="center">Forge</h2>
 
-<p align="center"><img width="400" height="200" src="https://github.com/MrBurdy/More-Machinery-Features/blob/main/media/forge_0.gif?raw=true"></p>
+<p align="center"><img width="400" height="200" src="https://media.giphy.com/media/eqJUd82go0ItPEnsx9/giphy.gif"></p>
 
 They exist with different materials sorted in order of efficiency: redstone, iron, gold, emerald, diamond, beacon and netherite.
 If it is made with redstone blocks, it will not require any fuel, but will be penalized by burning twice as slowly as in a normal furnace.
