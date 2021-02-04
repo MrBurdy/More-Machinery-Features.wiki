@@ -6,9 +6,7 @@
 <p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/21/05/036k.png"></p>
 
 It will need to be placed in water and be powered. Once inside, throw dried kelp to reload it, dried kelp allows you to navigate for 10 seconds. It can store 100 of them.
-
-
-<p align="center"><img width="400" height="200" src="https://media.giphy.com/media/lnvXRZ0SwOK68JgyF4/giphy.gif"></p>
+<p align="center"><img width="400" height="200" src="https://media.giphy.com/media/ecGhAPDeQpo2vmgTn1/giphy.gif"></p>
 
 
 If you are attacked, the submarine will protect you with its shield, which will decrease after each hit. Once at 0%, it will no longer protect you. You can recharge it of 1% with a Redstone powder.
