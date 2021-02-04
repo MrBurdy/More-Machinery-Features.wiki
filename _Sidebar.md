@@ -39,7 +39,7 @@
 
 ### **Dimensions**
 * Void Storage
-* Mining
+* [Mining](https://github.com/MrBurdy/More-Machinery-Features/wiki/Mining)
 * Hunting
 * Sea World
 * Endless Dungeon
@@ -55,8 +55,8 @@
 * [Number of bees and the quantity of honey displayed when retrieving hives or nests](https://github.com/MrBurdy/More-Machinery-Features/wiki/Beehive-and-Bee-Nest)
 
 ### **Miscellaneous**
-* Trapped Barrel
+* [Trapped Barrel](https://github.com/MrBurdy/More-Machinery-Features/wiki/Trapped-Barrel)
 * Ancient Scroll
 * [Enchant Reducer](https://github.com/MrBurdy/More-Machinery-Features/wiki/Enchant-Reducer)
-* Experience bush
+* [Experience bush](https://github.com/MrBurdy/More-Machinery-Features/wiki/Trapped-Barrel)
 * [Tools can be dyed](https://github.com/MrBurdy/More-Machinery-Features/wiki/Dyed-Tool)
