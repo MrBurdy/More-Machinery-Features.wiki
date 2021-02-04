@@ -52,7 +52,7 @@
 * [Horse statics are now visible](https://github.com/MrBurdy/More-Machinery-Features/wiki/Horse-statics)
 * [Villagers have names](https://github.com/MrBurdy/More-Machinery-Features/wiki/Villagers-names)
 * [New death message show coordinates](https://github.com/MrBurdy/More-Machinery-Features/wiki/death-message)
-* [Number of bees and the quantity of honey displayed when retrieving hives or nests](https://github.com/MrBurdy/More-Machinery-Features/wiki/honey_quantity)
+* [Number of bees and the quantity of honey displayed when retrieving hives or nests](https://github.com/MrBurdy/More-Machinery-Features/wiki/Beehive-and-Bee-Nest)
 
 ### **Miscellaneous**
 * Trapped Barrel
