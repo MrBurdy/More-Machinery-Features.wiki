@@ -13,17 +13,17 @@
 * [Automatic Tree Farm](https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Tree-Farm)
 * [Auto-feeder](https://github.com/MrBurdy/More-Machinery-Features/wiki/Auto-feeder)
 * [Killer](https://github.com/MrBurdy/More-Machinery-Features/wiki/Killer)
-* Automatic Fish Farm
-* Forges
-* Teleporter
-* Storage Drawers
-* Mob Catcher
-* Elevator
-* Mob Filter
-* Submarine
-* Fluid Tank
-* Redstone Transmitter
-* Digital Quarry
+* [Automatic Fish Farm](https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Fish-Farm)
+* [Forges](https://github.com/MrBurdy/More-Machinery-Features/wiki/Forges)
+* [Teleporter](https://github.com/MrBurdy/More-Machinery-Features/wiki/Teleporter)
+* [Storage Drawers](https://github.com/MrBurdy/More-Machinery-Features/wiki/Storage-Drawers)
+* [Mob Catcher](https://github.com/MrBurdy/More-Machinery-Features/wiki/Mob-Catcher)
+* [Elevator](https://github.com/MrBurdy/More-Machinery-Features/wiki/Elevator)
+* [Mob Filter](https://github.com/MrBurdy/More-Machinery-Features/wiki/Mob-Filter)
+* [Submarine](https://github.com/MrBurdy/More-Machinery-Features/wiki/Submarine)
+* [Fluid Tank](https://github.com/MrBurdy/More-Machinery-Features/wiki/Fluid-Tank)
+* [Redstone Transmitter](https://github.com/MrBurdy/More-Machinery-Features/wiki/Redstone-Transmitter)
+* (Digital Quarry](https://github.com/MrBurdy/More-Machinery-Features/wiki/Digital-Quarry)
 
 ### **Mobs**
 * [Tamed spider](https://github.com/MrBurdy/More-Machinery-Features/wiki/Tamed-spider)
