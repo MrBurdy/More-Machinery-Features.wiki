@@ -23,7 +23,7 @@
 * [Submarine](https://github.com/MrBurdy/More-Machinery-Features/wiki/Submarine)
 * [Fluid Tank](https://github.com/MrBurdy/More-Machinery-Features/wiki/Fluid-Tank)
 * [Redstone Transmitter](https://github.com/MrBurdy/More-Machinery-Features/wiki/Redstone-Transmitter)
-* (Digital Quarry](https://github.com/MrBurdy/More-Machinery-Features/wiki/Digital-Quarry)
+* [Digital Quarry](https://github.com/MrBurdy/More-Machinery-Features/wiki/Digital-Quarry)
 
 ### **Mobs**
 * [Tamed spider](https://github.com/MrBurdy/More-Machinery-Features/wiki/Tamed-spider)
