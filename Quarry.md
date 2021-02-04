@@ -30,6 +30,7 @@ chain_command_block
 structure_void
 structure_block
 </details>
+
 Your Quarry will have finished mining when underneath its containers is a 'special block' or if you manually destroy it by breaking one of its containers.
 When it has broken, it will have to be reloaded with its containers in the [Advanced Crafting Table](https://github.com/MrBurdy/More-Machinery-Features/wiki/Advanced-Crafting-Table) to be able to reuse it, no matter how the objects are arranged.
 <p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/21/05/3w19.png"></p>
