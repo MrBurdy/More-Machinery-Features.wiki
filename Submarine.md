@@ -7,5 +7,5 @@
 
 It will need to be placed in water and be powered. Once inside, throw dried kelp to reload it, dried kelp allows you to navigate for 10 seconds. It can store 100 of them.
 
-
+<p align="center"><img width="400" height="200" src="https://media2.giphy.com/media/LNfgRW0LXu2hJPpr2J/giphy.gif"></p>
 <p align="center"><img width="400" height="200" src="https://media.giphy.com/media/LNfgRW0LXu2hJPpr2J/giphy.gif"></p>
