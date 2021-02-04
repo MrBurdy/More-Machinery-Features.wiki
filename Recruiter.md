@@ -7,4 +7,4 @@ It has a limited stock of clay, each invocation will consume it. At his fifth in
 * Spawn: 5% chance to replace a zombie
 * Health points: 18
 * Speed: 18% faster than a normal zombie
-* Drops: Rotten Flesh, clay according to its remaining stock, stick, gold ingot.
+* Drops: Rotten Flesh, clay according to its remaining stock, stick, gold ingot
