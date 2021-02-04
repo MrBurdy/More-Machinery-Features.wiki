@@ -27,15 +27,15 @@
 
 ### **Mobs**
 * [Tamed spider](https://github.com/MrBurdy/More-Machinery-Features/wiki/Tamed-spider)
-* Recruiter
-* Malignant
-* Aid
-* Ender-bowman
-* Wandering Miner
-* Wolf upgrades
+* [Recruiter](https://github.com/MrBurdy/More-Machinery-Features/wiki/Recruiter)
+* [Malignant](https://github.com/MrBurdy/More-Machinery-Features/wiki/Malignant)
+* [Aid](https://github.com/MrBurdy/More-Machinery-Features/wiki/Aid)
+* [Ender-bowman](https://github.com/MrBurdy/More-Machinery-Features/wiki/Ender-bowman)
+* [Wandering Miner](https://github.com/MrBurdy/More-Machinery-Features/wiki/Wandering-Miner)
+* [Wolf upgrades](https://github.com/MrBurdy/More-Machinery-Features/wiki/Wolf-upgrades)
 
 ### **Structures**
-* Floating Island
+* [Floating Island](https://github.com/MrBurdy/More-Machinery-Features/wiki/Floating-Island)
 
 ### **Dimensions**
 * Void Storage
