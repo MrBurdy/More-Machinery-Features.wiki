@@ -59,4 +59,4 @@
 * Ancient Scroll
 * Enchant Reducer
 * Experience bush
-* Tools can be dyed
+* [Tools can be dyed]()
