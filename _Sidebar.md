@@ -2,6 +2,7 @@
 * [Overview](https://github.com/MrBurdy/More-Machinery-Features/wiki)
 * [Installation](https://github.com/MrBurdy/More-Machinery-Features/wiki/Installation)
 * [Update Logs](https://github.com/MrBurdy/More-Machinery-Features/wiki/Update-Logs)
+* [Planned Features](https://github.com/MrBurdy/More-Machinery-Features/wiki/Planned-Features)
 
 ### **Getting Started**
 * [Advanced Crafting Table](https://github.com/MrBurdy/More-Machinery-Features/wiki/Advanced-Crafting-Table)
