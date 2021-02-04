@@ -38,16 +38,16 @@ You will find here all versions, from the most modern to the most prehistoric.
 * Adding: a message appearing when you die, indicating the place of your death
 * Adding, Automatic Factory Farm can now have crimson and warped fences
 * Adding, when collecting a beehive or best nest, the number of honey is displayed
-* Adding Domestic Spider Egg and Trapped Chest to the recipe to get the eggs in creative
+* Adding Tamed spider Egg and Trapped Chest to the recipe to get the eggs in creative
 * Adding a lot of advancements
 * Adding secrets
 * Modification of the Automatic Tree Farm: it doesn't need to be reloaded anymore
 * Modification of the Automatic Factory Farm: the bone meal must now be placed in a container in the centre and it can now store up to 80 bone meal
 * Modification of the forge: the dragon ender egg forge has been removed and replaced by the netherite forge
 * Modification of the forge: the beacon forge and the netherite forge have exchanged their powers
-* Modification of the domestic spider: the egg now takes 10 minutes to hatch
-* Modification of the domestic spider: it now produces its web every 3 minutes and if it can't place it, it will drop some string
-* Modification of the domestic spider: its poison now gives Wither II for 20 seconds
+* Modification of the Tamed spider: the egg now takes 10 minutes to hatch
+* Modification of the Tamed spider: it now produces its web every 3 minutes and if it can't place it, it will drop some string
+* Modification of the Tamed spider: its poison now gives Wither II for 20 seconds
 * Modification of the Ender-bowman: it takes longer to teleport and can no longer appear in the End
 * Fixed: Quarry and the Automatic Factory Farm became black when they hit a block
 * Fixed: Mob Catcher can now capture any creature except bosses
@@ -109,7 +109,7 @@ You will find here all versions, from the most modern to the most prehistoric.
 ## Update 0.2: (June 19, 2016)
 * Adding: Quarry
 * Adding: Armor Stand can be customized
-* Adding: pet spider
+* Adding: Tamed spider
 * When you place one farm too close to another and the egg appears with the error message now the egg is called "Your farm are too close to each other! and it makes barrier particles
 * There is now a /title when installing the machine
 * Disables "logAdminCommands" to avoid leagues on servers
