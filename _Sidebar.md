@@ -58,5 +58,5 @@
 * [Trapped Barrel](https://github.com/MrBurdy/More-Machinery-Features/wiki/Trapped-Barrel)
 * Ancient Scroll
 * [Enchant Reducer](https://github.com/MrBurdy/More-Machinery-Features/wiki/Enchant-Reducer)
-* [Experience bush](https://github.com/MrBurdy/More-Machinery-Features/wiki/Trapped-Barrel)
+* [Experience bush](https://github.com/MrBurdy/More-Machinery-Features/wiki/Experience-bush)
 * [Tools can be dyed](https://github.com/MrBurdy/More-Machinery-Features/wiki/Dyed-Tool)
