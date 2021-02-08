@@ -8,27 +8,27 @@
 It will mine everything except 'special blocks'. It will go down to the very bottom with its 4 chests and 2 hoppers, replacing the fluids by glass
 <details>
 <summary>special blocks</summary>
-bedrock
-dropper
-barrel
-lodestone
-spawner
-furnace
-infested_chiseled_stone_bricks
-infested_cobblestone
-infested_cracked_stone_bricks
-infested_mossy_stone_bricks
-infested_stone
-infested_stone_bricks
-end_gateway
-end_portal
-end_portal_frame
-command_block
-barrier
-repeating_command_block
-chain_command_block
-structure_void
-structure_block
+<li>bedrock<\li>
+<li>dropper<\li>
+<li>barrel<\li>
+<li>lodestone<\li>
+<li>spawner<\li>
+<li>furnace<\li>
+<li>infested_chiseled_stone_bricks<\li>
+<li>infested_cobblestone<\li>
+<li>infested_cracked_stone_bricks<\li>
+<li>infested_mossy_stone_bricks<\li>
+<li>infested_stone<\li>
+<li>infested_stone_bricks<\li>
+<li>end_gateway<\li>
+<li>end_portal<\li>
+<li>end_portal_frame<\li>
+<li>command_block<\li>
+<li>barrier<\li>
+<li>repeating_command_block<\li>
+<li>chain_command_block<\li>
+<li>structure_void<\li>
+<li>structure_block<\li>
 </details>
 
 Your Quarry will have finished mining when underneath its containers is a 'special block' or if you manually destroy it by breaking one of its containers.
@@ -43,9 +43,9 @@ The second upgrade is named 'Smelting':
 Conversely, it allows the Quarry's crops to be cooked directly.
 <details>
 <summary>compatible blocks</summary>
-stone
-sand
-iron ore
-gold ores
+<li>stone<\li>
+<li>sand<\li>
+<li>iron ore<\li>
+<li>gold ore<\li>
 </details>
 
