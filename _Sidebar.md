@@ -1,68 +1,82 @@
+<h3>
 <details>
 <summary><strong>Home<\strong></summary>
+
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki">Overview</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Installation">Installation</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Update-Logs">Update Logs</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Planned-Features">Planned Features</a><\li>
-
 </details>
 
+<details>
+<summary><strong>Getting Started<\strong></summary>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Advanced-Crafting-Table">Advanced Crafting Table</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Installation">Recipe book</a><\li>
+</details>
 
+<details>
+<summary><strong>Machinery<\strong></summary>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Factory-Farm">Automatic Factory Farm</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Quarry">Quarry</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Tree-Farm">Automatic Tree Farm</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Auto-feeder">Auto-feeder</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Killer">Killer</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Fish-Farm">Automatic Fish Farm</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Forges">Forges</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Teleporter">Teleporter</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Storage-Drawers">Storage Drawers</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Mob-Catcher">Mob Catcher</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Elevator">Elevator</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Mob-Filter">Mob Filter</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Submarine">Submarine</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Fluid-Tank">Fluid Tank</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Redstone-Transmitter">Redstone Transmitter</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Digital-Quarry">Digital Quarry</a><\li>
+</details>
 
-### **Getting Started**
-* [Advanced Crafting Table](https://github.com/MrBurdy/More-Machinery-Features/wiki/Advanced-Crafting-Table)
-* [Recipe book](https://github.com/MrBurdy/More-Machinery-Features/wiki/Recipe-book)
+<details>
+<summary><strong>Mobs<\strong></summary>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Tamed-spider">Tamed spider</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Recruiter">Recruiter</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Malignant">Malignant</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Aid">Aid</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Ender-bowman">Ender-bowman</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Wandering-Miner">Wandering-Miner</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Wolf-upgrades">Wolf-upgrades</a><\li>
+</details>
 
-### **Machinery**
-* [Automatic Factory Farm](https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Factory-Farm)
-* [Quarry](https://github.com/MrBurdy/More-Machinery-Features/wiki/Quarry)
-* [Automatic Tree Farm](https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Tree-Farm)
-* [Auto-feeder](https://github.com/MrBurdy/More-Machinery-Features/wiki/Auto-feeder)
-* [Killer](https://github.com/MrBurdy/More-Machinery-Features/wiki/Killer)
-* [Automatic Fish Farm](https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Fish-Farm)
-* [Forges](https://github.com/MrBurdy/More-Machinery-Features/wiki/Forges)
-* [Teleporter](https://github.com/MrBurdy/More-Machinery-Features/wiki/Teleporter)
-* [Storage Drawers](https://github.com/MrBurdy/More-Machinery-Features/wiki/Storage-Drawers)
-* [Mob Catcher](https://github.com/MrBurdy/More-Machinery-Features/wiki/Mob-Catcher)
-* [Elevator](https://github.com/MrBurdy/More-Machinery-Features/wiki/Elevator)
-* [Mob Filter](https://github.com/MrBurdy/More-Machinery-Features/wiki/Mob-Filter)
-* [Submarine](https://github.com/MrBurdy/More-Machinery-Features/wiki/Submarine)
-* [Fluid Tank](https://github.com/MrBurdy/More-Machinery-Features/wiki/Fluid-Tank)
-* [Redstone Transmitter](https://github.com/MrBurdy/More-Machinery-Features/wiki/Redstone-Transmitter)
-* [Digital Quarry](https://github.com/MrBurdy/More-Machinery-Features/wiki/Digital-Quarry)
+<details>
+<summary><strong>Structures<\strong></summary>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Floating-Island">Floating-Island</a><\li>
+</details>
 
-### **Mobs**
-* [Tamed spider](https://github.com/MrBurdy/More-Machinery-Features/wiki/Tamed-spider)
-* [Recruiter](https://github.com/MrBurdy/More-Machinery-Features/wiki/Recruiter)
-* [Malignant](https://github.com/MrBurdy/More-Machinery-Features/wiki/Malignant)
-* [Aid](https://github.com/MrBurdy/More-Machinery-Features/wiki/Aid)
-* [Ender-bowman](https://github.com/MrBurdy/More-Machinery-Features/wiki/Ender-bowman)
-* [Wandering Miner](https://github.com/MrBurdy/More-Machinery-Features/wiki/Wandering-Miner)
-* [Wolf upgrades](https://github.com/MrBurdy/More-Machinery-Features/wiki/Wolf-upgrades)
+<details>
+<summary><strong>Dimensions<\strong></summary>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Void-Storage">Void Storage</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Mining">Mining</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Hunting">Hunting</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Sea-World">Sea World</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Endless-Dungeon">Endless Dungeon</a><\li>
+</details>
 
-### **Structures**
-* [Floating Island](https://github.com/MrBurdy/More-Machinery-Features/wiki/Floating-Island)
+<details>
+<summary><strong>Vanilla improvements<\strong></summary>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Customizable-Armor-Stand">Customizable Armor Stand</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/New-recipes">New recipes</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Loot-modification">Loot modification</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Spawner-and-Silk-Touch">Spawner and Silk Touch</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Horse-statics">Horse statics now visible</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Villagers-names">Villagers have names</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/death-message">Death message show coordinates</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Beehive-and-Bee-Nest">Number of bees and the quantity of honey displayed when retrieving hives or nests</a><\li>
+</details>
 
-### **Dimensions**
-* Void Storage
-* [Mining](https://github.com/MrBurdy/More-Machinery-Features/wiki/Mining)
-* Hunting
-* Sea World
-* Endless Dungeon
-
-### **Minecraft improvements**
-* [Customizable Armor Stand](https://github.com/MrBurdy/More-Machinery-Features/wiki/Customizable-Armor-Stand)
-* [New recipes](https://github.com/MrBurdy/More-Machinery-Features/wiki/New-recipes)
-* [Loot modification](https://github.com/MrBurdy/More-Machinery-Features/wiki/Loot-modification)
-* [Spawner and Silk Touch](https://github.com/MrBurdy/More-Machinery-Features/wiki/Spawner-and-Silk-Touch)
-* [Horse statics are now visible](https://github.com/MrBurdy/More-Machinery-Features/wiki/Horse-statics)
-* [Villagers have names](https://github.com/MrBurdy/More-Machinery-Features/wiki/Villagers-names)
-* [New death message show coordinates](https://github.com/MrBurdy/More-Machinery-Features/wiki/death-message)
-* [Number of bees and the quantity of honey displayed when retrieving hives or nests](https://github.com/MrBurdy/More-Machinery-Features/wiki/Beehive-and-Bee-Nest)
-
-### **Miscellaneous**
-* [Trapped Barrel](https://github.com/MrBurdy/More-Machinery-Features/wiki/Trapped-Barrel)
-* [Ancient Scroll](https://github.com/MrBurdy/More-Machinery-Features/wiki/Ancient-Scroll)
-* [Enchant Reducer](https://github.com/MrBurdy/More-Machinery-Features/wiki/Enchant-Reducer)
-* [Experience bush](https://github.com/MrBurdy/More-Machinery-Features/wiki/Experience-bush)
-* [Tools can be dyed](https://github.com/MrBurdy/More-Machinery-Features/wiki/Dyed-Tool)
+<details>
+<summary><strong>Miscellaneous<\strong></summary>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Trapped-Barrel">Trapped Barrel</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Ancient-Scroll">Ancient Scroll</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Enchant-Reducer">Enchant Reducer</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Experience-bush">Experience bush</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Dyed-Tool">Tools can be dyed</a><\li>
+</details>
+</h3>
