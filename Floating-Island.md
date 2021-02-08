@@ -1,5 +1,6 @@
 <h2 align="center">Floating Island</h2>
-Floating islands will now randomly appear in your world. 
+
+ Floating islands will now randomly appear in your world. 
 
 They will be composed of a house with a chest and a Vex or Phantom spawner.
 
@@ -20,7 +21,7 @@ They will be composed of a house with a chest and a Vex or Phantom spawner.
 <h3 align="center">Snowy</h3 >
 <p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/20/17/ry36.png"></p>
 
-The treasure hidden in its chests will be random but will always contain an [Ancient Scroll](https://github.com/MrBurdy/More-Machinery-Features/wiki/Ancient-Scroll) and a '[special item](https://github.com/MrBurdy/More-Machinery-Features/wiki/Floating-Island-Items)'. 
+The treasure hidden in its chests will be random but will always contain an '[Ancient Scroll](https://github.com/MrBurdy/More-Machinery-Features/wiki/Ancient-Scroll)' and a '[special item](https://github.com/MrBurdy/More-Machinery-Features/wiki/Floating-Island-Items)'. 
 
 `/function more_machinery_and_features:view`
 
