@@ -3,7 +3,7 @@ Download the latest version of the [Datapack](https://www.curseforge.com/minecra
 
 ## 2. Resource Pack
 
-Copy the file
+**Copy the file**
 
 In Minecraft, click on "Options", then on "Resource Packs" and finally on "Open resource pack folder"
 
