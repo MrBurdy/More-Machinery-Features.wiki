@@ -1,8 +1,8 @@
 <h2 align="center">Redstone Transmitter</h2>
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/21/05/0wz8.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/0wz8.png"></p>
 
 <p align="center">Here is the machine in action:</p>
-<p align="center"> <img width="400" height="200" src="https://media.giphy.com/media/jsoV9WAhAdVLTJcH4P/giphy.gif"></p>
+<p align="center"> <img width="479" height="246" src="https://media.giphy.com/media/jsoV9WAhAdVLTJcH4P/giphy.gif"></p>
 
 
 As you can see, the machine is in two parts:
