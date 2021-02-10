@@ -1,5 +1,5 @@
 <h2 align="center">Ancient Scroll</h2>
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/20/50/jmn4.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/50/jmn4.png"></p>
 
 When you enchant a book with a minimum of 15 levels, you will have a 14% chance to get an 'Ancient Scroll'.
 
