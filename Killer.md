@@ -1,5 +1,5 @@
 <h2 align="center">Killer</h2>
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/20/50/bxt5.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/50/bxt5.png"></p>
 <a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Tamed-spider"><p align="center">Click here to see how to have the Spider Venom</p></a>
 
 The Killer will kill entities where it looks, you have the settings: players (default), items, animals or mobs.
