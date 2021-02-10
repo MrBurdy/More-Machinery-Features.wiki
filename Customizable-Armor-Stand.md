@@ -1,5 +1,5 @@
 <h2 align="center">Customizable Armor Stand</h2>
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/18/38/1nq8.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/18/38/1nq8.png"></p>
 
 To customize them, you will have to position yourself in your Armor Stand and drop its objects:
 * a redstone, an armor stand with another position. (13 positions available)
