@@ -1,8 +1,8 @@
 <h2 align="center">Automatic Tree Farm</h2>
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/18/38/sw87.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/18/38/sw87.png"></p>
 <p align="center">⚠️ You have to replace the saplings depending on what you want.</p>
 
-<a href="https://youtu.be/ESeibvM5MAs"><p align="center"><img width="400" height="200" src="http://img.youtube.com/vi/ESeibvM5MAs/0.jpg"></p></a>
+<a href="https://youtu.be/ESeibvM5MAs"><p align="center"><img width="479" height="246" src="http://img.youtube.com/vi/ESeibvM5MAs/0.jpg"></p></a>
 <p align="center">Click to watch the video</p>
 In the first place, it will need to be supplied with saplings, it will store up to 12 saplings to be able to replant its trees.
 
