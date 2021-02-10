@@ -1,9 +1,9 @@
 <h2 align="center">component of the Automatic Factory Farm</h2>
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/18/38/nu6l.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/18/38/nu6l.png"></p>
 <p align="center"> This component will be needed to create your Automatic Factory Farm. </p>
 
 <h2 align="center">Automatic Factory Farm</h2>
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/21/05/63hv.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/63hv.png"></p>
 It can cultivate wheat, carrots, potatoes, beetroots or Nether warts as long as you provide it with what it needs to get started:
 
 * 9x9 flat zone and place it in the middle. It is suggested to place water in the middle to hydrate the cultures.
@@ -18,9 +18,9 @@ It can cultivate wheat, carrots, potatoes, beetroots or Nether warts as long as 
 This machine also enables the harvesting of melons, pumpkins, cactus and sugar cane without making any pre-settings.
 
 <h3 align="center">You can have a farm immediately with fences, torches and fences gates:</h3>
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/21/05/isb6.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/isb6.png"></p>
 <p align="center">in the center is an Automatic Factory Farm</p>
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/19/08/poc4.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/19/08/poc4.png"></p>
 ⚠️You can use any type of wood.
 
 
