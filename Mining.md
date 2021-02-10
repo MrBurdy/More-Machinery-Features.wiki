@@ -1,9 +1,9 @@
 <h2 align="center">Mining</h2>
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/20/34/047o.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/34/047o.png"></p>
 
 To access the dimension, you have to press the 'crouch' key and be on the block in question, to exit you will have to do the same but on the block that appears in the dimension.
 
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/20/34/ktyv.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/34/ktyv.png"></p>
 
 There are no creatures or structures in this dimension, you can mine in peace.
 The dimension being magical, you see everywhere like days, even in the deepest caves.
