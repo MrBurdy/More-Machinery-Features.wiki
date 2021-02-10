@@ -1,9 +1,9 @@
 <h2 align="center">Storage Drawers</h2>
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/20/28/eotd.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/28/eotd.png"></p>
 
 Once placed, you will have to place the item you want to store.
 
-<p align="center"><img width="400" height="200" src="https://www.zupimages.net/up/20/50/l1rn.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/50/l1rn.png"></p>
 
 ⚠️ It will only accept items that are strictly identical to the previous one, if you give it an item with a different name or another enchantment, it will reject it.
 
