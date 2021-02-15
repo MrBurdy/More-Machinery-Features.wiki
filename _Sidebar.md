@@ -61,8 +61,8 @@
 
 <details>
 <summary><strong>Vanilla improvements<\strong></summary>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Invisible-Item-Frame">Invisible Item Frame</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Customizable-Armor-Stand">Customizable Armor Stand</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Invisible-Item-Frame">Invisible Item Frame</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/New-recipes">New recipes</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Loot-modification">Loot modification</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Spawner-and-Silk-Touch">Spawner and Silk Touch</a><\li>
