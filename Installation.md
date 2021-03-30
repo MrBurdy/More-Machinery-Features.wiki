@@ -18,9 +18,6 @@ Copy the file
 You need to find the file of your Minecraft world
 
 ### Singleplayer
-
-In Minecraft, click on "Options", then on "Resource Packs" and finally on "Open resource pack folder"
-
 Go to the singleplayer world selection screen
 
 Click on your world, then on "Edit" and finally on "Open World Folder"
