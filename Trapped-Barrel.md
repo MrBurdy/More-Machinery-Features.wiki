@@ -6,4 +6,4 @@ For now, there are 150 different effects, but this catalog will grow in the next
 <p align="center"><img width="479" height="246" src="https://media.giphy.com/media/ukImSCfbYDTDb9J0LU/giphy.gif"></p>
 The effects are balanced and are intended to reward you for taking the risk, but there will be no abused items or huge destruction.
 
-Opening them is the only way to get the [Magic Mirror](https://github.com/MrBurdy/More-Machinery-Features/wiki/Magic_Mirror) and the [Escape Rope](https://github.com/MrBurdy/More-Machinery-Features/wiki/Escape_Rope).
+Opening them is the only way to get the [Magic Mirror](https://github.com/MrBurdy/More-Machinery-Features/wiki/Magic-Mirror) and the [Escape Rope](https://github.com/MrBurdy/More-Machinery-Features/wiki/Escape-Rope).
