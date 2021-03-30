@@ -18,3 +18,15 @@ Like the [Dyed Tool](https://github.com/MrBurdy/More-Machinery-Features/wiki/Dye
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/13/0hgv.png"></p>
 
 
+
+<h2 align="center">Explosive Torpedo</h2>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/13/kyf5.png"></p>
+<p align="center"> New weapon that blows up the Drowned. </p>
+
+The craft makes 8 torpedoes, to use them, you will have to be in the submarine, each use will consume 1% of energy.
+
+The torpedoes being unstable, will explode on contact with the air or after 4 seconds without hitting something.
+
+They do as much damage as a TNT. It will require 1.25 seconds between each shot.
+
+
