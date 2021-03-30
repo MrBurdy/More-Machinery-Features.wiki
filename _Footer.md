@@ -1,1 +1,1 @@
-BisectHosting: use the code "MrBurdy" to get a 25% reduction on your first month!
+<a href="http://bisecthosting.com/mrburdy">Bisecthosting</a>: use the code "MrBurdy" to get a 25% reduction on your first month!
