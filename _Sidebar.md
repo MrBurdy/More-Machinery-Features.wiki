@@ -75,6 +75,8 @@
 <details>
 <summary><strong>Miscellaneous<\strong></summary>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Trapped-Barrel">Trapped Barrel</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Magic-Mirror">Magic Mirror</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Escape-Rope">Escape Rope</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Ancient-Scroll">Ancient Scroll</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Enchant-Reducer">Enchant Reducer</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Experience-bush">Experience bush</a><\li>
