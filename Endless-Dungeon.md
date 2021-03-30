@@ -14,6 +14,7 @@ Starter kit will be provided:
 
 Your goal will be to go from room to room, there are different types:
 * Common: these are the normal and most common rooms.
+* Beacon: a room with an active Beacon.
 * Trade: the room where the villagers will propose you to trade.
 * Safe: a peaceful room, with beds, chests and sometimes iron golems to protect you.
 * Teleporter: the teleporter room always works in pairs. Room A, teleports you to room B and room B, teleports you to room A.
