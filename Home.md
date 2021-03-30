@@ -9,7 +9,7 @@ I'm trying to improve all aspects of minecraft and give you an optimal gaming ex
 
 <img width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Patreon_logo.svg/1024px-Patreon_logo.svg.png">[Support me](https://www.patreon.com/MrBurdy)
 
-<p align="center">   I have partnered with BisectHosting! </p>
+<p align="center">   I have partnered with <a href="http://bisecthosting.com/mrburdy">Bisecthosting</a>! </p>
 <p align="center"><img width="559" height="276" src="https://www.zupimages.net/up/21/05/ywz2.png"></p>
-<p align="center"> BisectHosting offers fast, simple and quality server hosting. After your purchase, the server is already configured and ready to use. </p>
+<p align="center"> <a href="http://bisecthosting.com/mrburdy">Bisecthosting</a> offers fast, simple and quality server hosting. After your purchase, the server is already configured and ready to use. </p>
 <p align="center">Use the code "MrBurdy" to get a 25% reduction on your first month as a new client for one of their gaming servers. </p>
