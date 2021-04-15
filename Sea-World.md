@@ -17,3 +17,6 @@ We can catch 5 new fish, they give potion effects when eaten.
 <li>Flying Fish: gives Levitation XX for 1 second, Slow Falling II for 80 seconds and restores 10 points of food and saturation.<\li>
 <li>Zebrafish: gives Health Boost II for 3 minutes, Regeneration IV for 2 seconds and restores 15 points of food and saturation.<\li>
 </details>
+
+Sometimes you can find a village:
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/15/7z4d.png"></p>
