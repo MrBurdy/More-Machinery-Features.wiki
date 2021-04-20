@@ -79,7 +79,7 @@
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Escape-Rope">Escape Rope</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Ancient-Scroll">Ancient Scroll</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Enchant-Reducer">Enchant Reducer</a><\li>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Experience-bush">Experience bush</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Experience-bush">Experience Bush</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Dyed-Tool">Tools can be dyed</a><\li>
 </details>
 </h3>
