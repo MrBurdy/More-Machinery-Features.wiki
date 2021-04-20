@@ -36,7 +36,7 @@
 
 <details>
 <summary><strong>Mobs<\strong></summary>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Tamed-spider">Tamed spider</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Tamed-spider">Tamed Spider</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Recruiter">Recruiter</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Malignant">Malignant</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Aid">Aid</a><\li>
