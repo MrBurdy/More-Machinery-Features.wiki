@@ -41,13 +41,13 @@
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Malignant">Malignant</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Aid">Aid</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Ender-bowman">Ender-bowman</a><\li>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Wandering-Miner">Wandering-Miner</a><\li>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Wolf-upgrades">Wolf-upgrades</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Wandering-Miner">Wandering Miner</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Wolf-upgrades">Wolf Upgrades</a><\li>
 </details>
 
 <details>
 <summary><strong>Structures<\strong></summary>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Floating-Island">Floating-Island</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Floating-Island">Floating Island</a><\li>
 </details>
 
 <details>
