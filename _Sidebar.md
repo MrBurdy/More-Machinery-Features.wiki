@@ -19,7 +19,7 @@
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Factory-Farm">Automatic Factory Farm</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Quarry">Quarry</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Tree-Farm">Automatic Tree Farm</a><\li>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Auto-feeder">Auto-feeder</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Auto-feeder">Auto Feeder</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Killer">Killer</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Automatic-Fish-Farm">Automatic Fish Farm</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Forges">Forges</a><\li>
