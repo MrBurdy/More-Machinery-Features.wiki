@@ -1,4 +1,4 @@
-<h2 align="center">Tamed spider</h2>
+<h2 align="center">Tamed Spider</h2>
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/17/xlrz.png"></p>
 
 To obtain it, you will have to kill spiders until one of them gives you the egg.
