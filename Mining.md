@@ -11,3 +11,5 @@ The dimension being magical, you see everywhere like days, even in the deepest c
 Note: Emerald is naturally generated in this world.
 
 It is here where you can sometimes find on the surface, the '[Experience Bush](https://github.com/MrBurdy/More-Machinery-Features/wiki/Experience-bush)'.
+
+⚠️ To remove your Mining, be on it and right click on it with a flint and steel.
