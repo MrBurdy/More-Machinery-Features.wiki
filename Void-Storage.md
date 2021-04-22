@@ -20,7 +20,7 @@ To create a ticket, go to your block and drop a paper.
 
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/15/xj8w.png"></p>
 
-⚠️ To destroy your Void Storage, you have to be the creator and break the block. The construction inside will be lost but you recover the contents.
+⚠️ To destroy your Void Storage, you have to be the creator. The construction inside will be lost but you recover the contents.
 
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/28/4s1y.png"></p>
 
