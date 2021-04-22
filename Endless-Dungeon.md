@@ -44,3 +44,5 @@ Rarely, a large room will be generated, this one will be inhabited by a boss.
 There are currently 3 different bosses, they will give their dead a specific item to each boss and a boss key.
 
 The Skeleton boss and the Zombie boss are both currently in beta, their fights will be improved in a future update.
+
+⚠️ To remove your Endless Dungeon, be on it and right click on it with a flint and steel.
