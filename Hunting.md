@@ -7,3 +7,5 @@ To access the dimension, you have to press the 'crouch' key and be on the block 
 
 There are no caves in this dimension, however, abandoned villages and pyramids are generated there.
 You can easily make monster farms.
+
+⚠️ To remove your Hunting, be on it and right click on it with a flint and steel.
