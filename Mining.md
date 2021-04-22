@@ -12,4 +12,4 @@ Note: Emerald is naturally generated in this world.
 
 It is here where you can sometimes find on the surface, the '[Experience Bush](https://github.com/MrBurdy/More-Machinery-Features/wiki/Experience-bush)'.
 
-⚠️ To remove your Mining, be on it and right click on it with a flint and steel.
+⚠️ To remove your Mining block, be on it and right click on it with a flint and steel.
