@@ -20,3 +20,5 @@ We can catch 5 new fish, they give potion effects when eaten.
 
 Sometimes you can find a village:
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/15/7z4d.png"></p>
+
+⚠️ To remove your Sea World block, be on it and right click on it with a flint and steel.
