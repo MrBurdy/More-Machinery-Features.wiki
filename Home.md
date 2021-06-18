@@ -5,7 +5,6 @@ This datapack adds a lot of content, from machines, creatures, structures or eve
 I'm trying to improve all aspects of minecraft and give you an optimal gaming experience.                                           
     If you have any suggestions, don't hesitate to let me know.
 
-<img width="40" height="40" src="https://cdn0.iconfinder.com/data/icons/free-social-media-set/24/discord-512.png">[Community](https://discord.com/invite/VcmFPZP)
 
 <p align="center">   I have partnered with <a href="http://bisecthosting.com/mrburdy">Bisecthosting</a>! </p>
 <p align="center"><img width="559" height="276" src="https://www.zupimages.net/up/21/05/ywz2.png"></p>
