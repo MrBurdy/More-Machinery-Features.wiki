@@ -6,6 +6,11 @@ I'm trying to improve all aspects of minecraft and give you an optimal gaming ex
     If you have any suggestions, don't hesitate to let me know.
 
 
+
+
+
+
+
 <p align="center">   I have partnered with <a href="http://bisecthosting.com/mrburdy">Bisecthosting</a>! </p>
 <p align="center"><img width="559" height="276" src="https://www.zupimages.net/up/21/05/ywz2.png"></p>
 <p align="center"> <a href="http://bisecthosting.com/mrburdy">Bisecthosting</a> offers fast, simple and quality server hosting. After your purchase, the server is already configured and ready to use. </p>
