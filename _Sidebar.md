@@ -11,7 +11,7 @@
 <details>
 <summary><strong>Getting Started<\strong></summary>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Advanced-Crafting-Table">Advanced Crafting Table</a><\li>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Recipe-book">Recipe book</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Recipes-book">Recipe book</a><\li>
 </details>
 
 <details>
