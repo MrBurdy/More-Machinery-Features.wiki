@@ -3,12 +3,12 @@
 
 To access your dimension, you will have to be on the block and press the 'sneak' key.
 
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/06/cyqb.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/31/31c4.png"></p>
 
 
 Here is your dimension of 7x7x5, you can decorate it as you wish, nobody will be able to destroy your small secret room. To exit, you must go back to the block and press the 'sneak' key.
 
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/28/t7gk.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/31/mzxo.png"></p>
 
 
 
@@ -18,11 +18,11 @@ Your friends must have your Void Storage ticket in their inventory to access it.
 
 To create a ticket, go to your block and drop a paper.
 
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/15/xj8w.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/31/tjme.png"></p>
 
 ⚠️ To remove your Void Storage, you have to be the creator. The construction inside will be lost but you recover the contents.
 
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/28/4s1y.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/31/bz7y.png"></p>
 
 Here's an example of design, I'm not very good in construction I'm waiting to see yours.
 
