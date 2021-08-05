@@ -3,9 +3,11 @@
 
 To access the dimension, you have to press the 'crouch' key and be on the block in question, to exit you will have to do the same but on the block that appears in the dimension.
 
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/14/dn5v.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/31/1kqj.png"></p>
 
 This dimension full of tropical oceans and deserted islands, the ideal place to relax?
+
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/14/dn5v.png"></p>
 
 We can catch 5 new fish, they give potion effects when eaten.
 
