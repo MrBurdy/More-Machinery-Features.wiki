@@ -3,7 +3,7 @@
 
 To access the dimension, you have to press the 'crouch' key and be on the block in question, to exit you will have to do the same but on the block that appears in the dimension.
 
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/8whq.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/31/1agh.png"></p>
 
 Starter kit will be provided:
 * 12 keys that will open the different doors of the dungeon.
@@ -11,6 +11,8 @@ Starter kit will be provided:
 * 2 chorus fruit which once eaten, will teleport you to the first room.
 * 1 compass pointing to the first room.
 * 1 map
+
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/8whq.png"></p>
 
 Your goal will be to go from room to room, there are different types:
 * Common: these are the normal and most common rooms.
