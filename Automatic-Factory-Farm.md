@@ -17,9 +17,11 @@ It can cultivate wheat, carrots, potatoes, beetroots or Nether warts as long as 
 
 This machine also enables the harvesting of melons, pumpkins, cactus and sugar cane without making any pre-settings.
 
-<h3 align="center">You can have a farm immediately with fences, torches and fences gates:</h3>
+<p>The machine will teleport its crop to the center of one of its sides. You can change this side by dropping a chest on it until it is comfortable for you. To get your machine back, break the center block where you previously placed it.</p>
+
+<p>A small but useful option is to add fences, torches and gates directly to your farm to protect it:</p>
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/isb6.png"></p>
-<p align="center">in the center is an Automatic Factory Farm</p>
+
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/19/08/poc4.png"></p>
 ⚠️You can use any type of wood.
 
