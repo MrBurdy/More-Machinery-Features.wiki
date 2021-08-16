@@ -12,15 +12,13 @@ Here is your dimension of 7x7x5, you can decorate it as you wish, nobody will be
 
 
 
-⚠️You can only have one Void Storage.
-
-Your friends must have your Void Storage ticket in their inventory to access it.
+Your friends must have your Void Storage ticket in their hand to access yours.
 
 To create a ticket, go to your block and drop a paper.
 
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/31/tjme.png"></p>
 
-⚠️ To remove your Void Storage, you have to be the creator. The construction inside will be lost but you recover the contents.
+⚠️Like the ender chest, you can only have one Void Storage.
 
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/31/bz7y.png"></p>
 
