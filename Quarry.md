@@ -34,18 +34,10 @@ It will mine everything except 'special blocks'. It will go down to the very bot
 Your Quarry will have finished mining when underneath its containers is a 'special block' or if you manually destroy it by breaking one of its containers.
 When it has broken, it will have to be reloaded with its containers in the [Advanced Crafting Table](https://github.com/MrBurdy/More-Machinery-Features/wiki/Advanced-Crafting-Table) to be able to reuse it, no matter how the objects are arranged.
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/3w19.png"></p>
-You can choose between two upgrades for your Quarry, the first one is 'Silk Touch':
+You can choose between two enchantments for your Quarry, the first one is 'Silk Touch':
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/7fn9.png"></p>
-The book contains the 'Silk Touch' enchantment, this upgrade will allow you to recover minerals as with the Silk Touch enchantment of the same name.
+The book contains the 'Silk Touch' enchantment, this enchantment will allow you to recover minerals as with the Silk Touch enchantment of the same name.
 
-The second upgrade is named 'Smelting':
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/zmbn.png"></p>
-Conversely, it allows the Quarry's crops to be cooked directly.
-<details>
-<summary>compatible blocks</summary>
-<li>stone<\li>
-<li>sand<\li>
-<li>iron ore<\li>
-<li>gold ore<\li>
-</details>
-
+The second enchantment is named 'Fortune III':
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/33/6f4d.png"></p>
+The book contains the enchantment 'Fortune III', this enchantment allows you to have more loot when you mine an ore.
