@@ -1,8 +1,68 @@
 
 You will find here all versions, from the most modern to the most prehistoric.
 
+## Update 1.4.1:
+* Updated Resource Pack.
+* Updated to be compatible with 1.17.
+* Added, the "Block of Raw Ore" can be cooked to give directly their corresponding blocks.
+* General optimization.
+
 ## Update 1.4:
-* 
+* Updated Resource Pack.
+* Updated terms of use.
+* Added dimension: Endless dungeon.
+* Added Digital Quarry.
+* Added Quarry with Fortune III enchantment.
+* Added the Fluid Tank.
+* Added the Redstone Transmitter.
+* Added the Experience Bush.
+* Added the Explosive Torpedo.
+* Added Magic Mirror and Escape Rope.
+* Added the Recipes book.
+* Added 50 new effects for the Trapped Barrel. (150 in total)
+* Added a new enchantment system: Ancient Scroll.
+* Added for the armor holder: you can show or hide its first name.
+* Added first names to the villagers. ( 1 000 )
+* Added Adult mode for the Mob Filter.
+* Added, tools can be colored.
+* Added, Item Frame can be made invisible.
+* Added the Empty Can and 5 new fishes available in the 'Sea World' dimension.
+* Modified the Submarine: added a container.
+* Modified the Submarine: it becomes unbreakable when a player is inside.
+* Modified the Submarine: added 16 variants with the 16 colors of Minecraft.
+* Modified the Automatic Factory Farm: the hoe shows the center and the teleportation area.
+* Modified the Automatic Tree Farm: you can see the information via the hoe.
+* Modified the Teleporter: it now works in all dimensions of the Data Pack.
+* Modified the Mob Catcher: becomes enchanted when it contains a creature.
+* Modified the Hunting dimension: added pyramids and abandoned villages.
+* Modified the Sea World dimension: added villages that appear in the Jungle Edge.
+* Modified the Sea World dimension: skeletons will no longer have a bow but can have a stone sword.
+* Modified the Void Storage.
+* Modified the Tamed Spider: the egg now hatches in 5 minutes.
+* Modified the Tamed Spider: the egg now has a 2% chance of being dropped and the enchantment 'Looting' gives a better chance. ( 2 + ( 1.5 x Looting_Level ) )
+* Tamed Spider modification: now takes 20 minutes to grow but must be fed every 5 minutes.
+* Modified the Tamed Spider: produces its web every 2 minutes and its venom every 5 minutes.
+* Modified the 'Burner' to 'Killer'.
+* Modified the Storage Drawers: the number of items is now displayed in the block interface.
+* Modified the Storage Drawers: you can now retrieve and replace it while it contains items.
+* Modified and upgraded the command:
+' /function more_machinery_and_features:giveall '
+* Modified the Floating Islands: added 'Ancient Scrolls' in the chests.
+* Modified the Floating Islands: changed the generation system.
+* Modified: when you put a Data Pack egg on a spawner, the spawner will be reset and the egg will be given back to you.
+* Trapped Chest changed to Trapped Barrel.
+* Modified the Recruiter, it is now faster than a zombie and its invocation now takes 6 seconds.
+* Modified the Aid, it now appears with 3 random monsters. ( zombie or skeleton or creeper )
+* Modified the Wandering Miner: it now appears in all caves and close to a player.
+* Removed the Trapped Chest Finder.
+* Removed the Quarry with the Smelting enchantment.
+* Removed the generation of Trapped Barrel in caves.
+* Removed the recipe for cheating eggs (now included in the command '/function more_machinery_and_features:giveall ' )
+* Fixed a bug: the submarine was reset when placed on land.
+* Fixed a bug: the functionality to retrieve a spawner in survival mode was not working properly anymore.
+* Fixed a bug: the message on death did not work if the gamerule doImmediateRespawn was set to true.
+* Fixed a Minecraft bug: the Automatic Factory Farm and the Quarry sometimes had a visual problem due to Minecraft, the system has been modified and the problem is now solved.
+* General optimization.
 
 ## Update 1.3.1: (September 15, 2020)
 * Adding new advancements
