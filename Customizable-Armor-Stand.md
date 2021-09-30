@@ -3,7 +3,7 @@
 
 To customize them, you will have to position yourself in your Armor Stand and drop its objects:
 * a redstone, an armor stand with another position. (13 positions available)
-* two sticks, an armor stand with hands.
+* a stick, an armor stand with hands.
 * a shear, an armor stand without hands.
 * a milk bucket, a normal size armor stand.
 * a bowl, a small armor stand.
