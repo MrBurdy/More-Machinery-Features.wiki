@@ -1,13 +1,13 @@
 
 You will find here all versions, from the most modern to the most prehistoric.
 
-## Update 1.4.1:
+## Update 1.4.1: (September 30, 2021)
 * Updated Resource Pack.
 * Updated to be compatible with 1.17.
 * Added, the "Block of Raw Ore" can be cooked to give directly their corresponding blocks.
 * General optimization.
 
-## Update 1.4:
+## Update 1.4: (September 30, 2021)
 * Updated Resource Pack.
 * Updated terms of use.
 * Added dimension: Endless dungeon.
