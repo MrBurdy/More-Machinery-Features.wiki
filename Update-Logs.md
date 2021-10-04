@@ -1,6 +1,13 @@
 
 You will find here all versions, from the most modern to the most prehistoric.
 
+## Update 1.4.1.1: (October 04, 2021)
+* Updated datapack description. (pack.mcmeta)
+* Added a craft for the Sculk Sensor
+* Modification if the dimensions are not loaded correctly, you cannot craft them anymore.
+* Modification, we can also make the Glow Item Frame invisible.
+* Fixed the Tresor Finder, the particles will disappear correctly.
+
 ## Update 1.4.1: (September 30, 2021)
 * Updated Resource Pack.
 * Updated to be compatible with 1.17.
