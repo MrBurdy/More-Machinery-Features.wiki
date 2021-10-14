@@ -1,9 +1,26 @@
 
 You will find here all versions, from the most modern to the most prehistoric.
 
+## Update 1.4.2: (October 14, 2021)
+* Added Boss Heads. (trophy)
+* Added, the current upgrades of a wolf can be displayed. ( Sneak + Right Click)
+* Added a craft for the Door Key.
+* Added a craft for the Bundle.
+* Modification of the forges.
+* Modification of the Enchant Reducer, it now accepts enchanted books.
+* Modification of the trapped barrel, you can now craft several at the same time.
+* Modification of Magic Mirror cooldown reduced to 2 minutes.
+* Modification of '/function more_machinery_and_features:giveall' to '/function mmaf:giveall'. (same for all other commands)
+* Modification of the Ancient Scroll 'Howl Vision', the night vision effect no longer blinks.
+* Fixed the Ancient Scroll 'Veining', it will no longer display an inappropriate error message. 
+* Fixed the Ancient Scroll 'Vigor', it is compatible with all chest plates and no longer causes armor problems.
+* Fixed the Trapped Barrel also gave the effects to the spectators.
+* Fixed the Magic Mirror, it was not teleporting to the right place due to the "Nether".
+* Fixed Magic Mirror, it didn't change the gamemode when leaving/joining the Endless Dungeon
+
 ## Update 1.4.1.1: (October 04, 2021)
 * Updated datapack description. (pack.mcmeta)
-* Added a craft for the Sculk Sensor
+* Added a craft for the Sculk Sensor.
 * Modification if the dimensions are not loaded correctly, you cannot craft them anymore.
 * Modification, we can also make the Glow Item Frame invisible.
 * Fixed the Tresor Finder, the particles will disappear correctly.
