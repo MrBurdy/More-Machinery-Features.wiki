@@ -1,21 +1,43 @@
-<h2 align="center">Forge</h2>
+<h2 align="center">Redstone Forge</h2>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/41/uo83.png"></p>
 
-<p align="center"><img width="479" height="246" src="https://media.giphy.com/media/eqJUd82go0ItPEnsx9/giphy.gif"></p>
 
-They exist with different materials sorted in order of efficiency: redstone, iron, gold, emerald, diamond, beacon and netherite.
-If it is made with redstone blocks, it will not require any fuel, but will be penalized by burning twice as slowly as in a normal furnace.
-<details>
-<summary>More about cooking time</summary>
-<li>Redstone forge: cooks 64 items in 21 minutes and 20 seconds.<\li>
-<li>Normal furnace: cooks 64 items in 10 minutes and 40 seconds.<\li>
-<li>Iron forge: cooks 64 items in 8 minutes.<\li>
-<li>Gold forge: cooks 64 items in 5 minutes and 20 seconds.<\li>
-<li>Emerald forge: cooks 64 items in 2 minutes and 40 seconds.<\li>
-<li>Diamond forge: cooks 64 items in 1 minute and 20 seconds.<\li>
-<li>Beacon forge: cooks 64 items in 32 seconds.<\li>
-<li>Netherite forge: Fired 64 items in 3.2 seconds.<\li>
+Speed: 20 seconds per item.
 
-</details>
-To remove it, mine the furnace or one of the blocks of the ring, you recover your coal at the same time.
+It doesn't need fuel but it will be slower than a normal Furnace. You can also use a Smoker instead of the Blast Furnace.
 
-The unused center of the ring will be used for your hopper for example to recover the cooked item.
+<h2 align="center">Copper Forge</h2>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/41/ootx.png"></p>
+Speed: 6.25 seconds per item
+
+You can also use a Smoker instead of the Blast Furnace.
+
+<h2 align="center">Iron Forge</h2>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/41/y1ge.png"></p>
+Speed: 4 seconds per item
+
+The item in the center is the previous forge. (Copper Forge)
+
+<h2 align="center">Gold Forge</h2>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/41/npxs.png"></p>
+Speed: 2 seconds per item
+
+The item in the center is the previous forge. (Iron Forge)
+
+<h2 align="center">Emerald Forge</h2>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/41/r09z.png"></p>
+Speed: 1 second per item
+
+The item in the center is the previous forge. (Gold Forge)
+
+<h2 align="center">Diamond Forge</h2>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/41/cuob.png"></p>
+Speed: 0.5 seconds per item
+
+The item in the center is the previous forge. (Emerald Forge)
+
+<h2 align="center">Netherite Forge</h2>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/41/zvou.png"></p>
+Speed: 0.15 seconds per item
+
+The item in the center is the previous forge. (Diamond Forge)
