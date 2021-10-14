@@ -49,6 +49,6 @@ The Skeleton boss and the Zombie boss are both currently in beta, their fights w
 
 If you run out of Door Key here's how to craft it:
 
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/viewer.php?id=21/41/f3aq.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/41/f3aq.png"></p>
 
 ⚠️ To remove your Endless Dungeon, be on it and right click on it with a flint and steel.
