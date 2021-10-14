@@ -6,7 +6,7 @@ To access the dimension, you have to press the 'crouch' key and be on the block 
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/31/1agh.png"></p>
 
 Starter kit will be provided:
-* 12 keys that will open the different doors of the dungeon.
+* 12 Door Keys that will open the different doors of the dungeon.
 * 4 glowstones, to be able to respawn with the Respawn Anchor.
 * 2 chorus fruit which once eaten, will teleport you to the first room.
 * 1 compass pointing to the first room.
@@ -43,8 +43,12 @@ The pickaxe can be purchased from the villagers and found randomly in chests.
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/hza6.png"></p>
 
 Rarely, a large room will be generated, this one will be inhabited by a boss.
-There are currently 3 different bosses, they will give their dead a specific item to each boss and a boss key.
+There are currently 3 different bosses, they will give their dead an item specific to each boss, a boss key and their head.
 
 The Skeleton boss and the Zombie boss are both currently in beta, their fights will be improved in a future update.
+
+If you run out of Door Key here's how to craft it:
+
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/viewer.php?id=21/41/f3aq.png"></p>
 
 ⚠️ To remove your Endless Dungeon, be on it and right click on it with a flint and steel.
