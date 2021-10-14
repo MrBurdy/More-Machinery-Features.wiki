@@ -2,4 +2,4 @@
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/41/gn23.png"></p>
 
 
-In progress
+This page is currently being written.
