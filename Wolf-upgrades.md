@@ -2,7 +2,7 @@
 <p align="center"><img width="479" height="246" src="https://vignette.wikia.nocookie.net/minecraft_gamepedia/images/4/46/Begging_Tame_Wolf.png?version=94e737a442a99d0075db2858d16e97a4"></p>
 
 You can now upgrade it with various enhancements to make it stronger against monsters.
-
+Sneak + Right Click to show the current upgrades.
 
 <h2 align="center">Armor upgrades</h2>
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/34/nzuc.png"></p>
