@@ -6,7 +6,7 @@ You will find here all versions, from the most modern to the most prehistoric.
 * Added, the current upgrades of a wolf can be displayed. ( Sneak + Right Click)
 * Added a craft for the Door Key.
 * Added a craft for the Bundle.
-* Modification of the forges.
+* Modification of the Forges.
 * Modification of the Enchant Reducer, it now accepts enchanted books.
 * Modification of the Trapped Barrel, you can now craft several at the same time.
 * Modification of Magic Mirror cooldown reduced to 2 minutes.
