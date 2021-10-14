@@ -8,7 +8,7 @@ You will find here all versions, from the most modern to the most prehistoric.
 * Added a craft for the Bundle.
 * Modification of the forges.
 * Modification of the Enchant Reducer, it now accepts enchanted books.
-* Modification of the trapped barrel, you can now craft several at the same time.
+* Modification of the Trapped Barrel, you can now craft several at the same time.
 * Modification of Magic Mirror cooldown reduced to 2 minutes.
 * Modification of '/function more_machinery_and_features:giveall' to '/function mmaf:giveall'. (same for all other commands)
 * Modification of the Ancient Scroll 'Howl Vision', the night vision effect no longer blinks.
