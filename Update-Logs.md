@@ -2,6 +2,7 @@
 You will find here all versions, from the most modern to the most prehistoric.
 
 ## Update 1.4.2: (October 14, 2021)
+* Updated Resource Pack.
 * Added Boss Heads. (trophy)
 * Added, the current upgrades of a wolf can be displayed. ( Sneak + Right Click)
 * Added a craft for the Door Key.
