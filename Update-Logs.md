@@ -1,6 +1,15 @@
 
 You will find here all versions, from the most modern to the most prehistoric.
 
+## Update 1.4.3: (October 20, 2021)
+* Updated Resource Pack.
+* Added the Ancient Scroll: Velocity
+* Added armor can be dyed. (requires Optifine)
+* Added a surprise in the Minecraft Spawn Bonus Chest.
+* Modification of the chance of getting an Ancient Scroll when enchanting an item from 15% to 20%.
+* Modification of the texture of the Yellow Submarine.
+* Fixed the boxes in the Endless Dungeon which were empty.
+
 ## Update 1.4.2: (October 14, 2021)
 * Updated Resource Pack.
 * Added Boss Heads. (trophy)
