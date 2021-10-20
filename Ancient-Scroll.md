@@ -1,7 +1,7 @@
 <h2 align="center">Ancient Scroll</h2>
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/50/jmn4.png"></p>
 
-When you enchant a book with a minimum of 15 levels, you will have a 14% chance to get an 'Ancient Scroll'.
+When you enchant a book with a minimum of 15 levels, you will have a 20% chance to get an 'Ancient Scroll'.
 
 To apply the enchantment, it is necessary to place the Ancient Scroll and the item you wish to enchant in the [Advanced Crafting Table](https://github.com/MrBurdy/More-Machinery-Features/wiki/Advanced-Crafting-Table).
 
@@ -37,6 +37,11 @@ Available only in the '[Endless dungeon](https://github.com/MrBurdy/More-Machine
 The equivalent of the sharpness enchantment, here is the formula to calculate the damage added by it:
 
 `0.75 x level + 0.25`
+
+<h3 align="center">Velocity</h3>
+
+Available in 3 levels, this enchantment can be applied on the boots.
+It adds 5% more speed per level.
 
 
 
