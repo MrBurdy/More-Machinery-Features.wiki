@@ -26,6 +26,7 @@
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Forges">Forges</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Teleporter">Teleporter</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Storage-Drawers">Storage Drawers</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Cloning">Cloning</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Mob-Catcher">Mob Catcher</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Elevator">Elevator</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Mob-Filter">Mob Filter</a><\li>
