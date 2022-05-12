@@ -1,9 +1,17 @@
 
 You will find here all versions, from the most modern to the most prehistoric.
 
+## Update 1.4.4: (May 12, 2022)
+* Updated Resource Pack.
+* Updated to be compatible with 1.18.2.
+* Added: Cloning.
+* Added: new rooms for the Endless Dungeon.
+* Modification of the Digital Quarry: it now works by Dimension.
+* Modification of the structures: can be/locate. 
+
 ## Update 1.4.3: (October 20, 2021)
 * Updated Resource Pack.
-* Added the Ancient Scroll: Velocity
+* Added the Ancient Scroll: Velocity.
 * Added armor can be dyed. (requires Optifine)
 * Added a surprise in the Minecraft Spawn Bonus Chest.
 * Modification of the chance of getting an Ancient Scroll when enchanting an item from 15% to 20%.
