@@ -6,3 +6,5 @@ To use it, you will need to place it next to the creature you want to capture. I
 <p align="center"><img width="479" height="246" src="https://media.giphy.com/media/Ld6D4G735XkK0pGdTC/giphy.gif"></p>
 
 ⚠️ The bosses Wither and Ender Dragon, cannot be captured.
+
+With two Mob Catcher you can [clone](https://github.com/MrBurdy/More-Machinery-Features/wiki/Cloning)your entities.
