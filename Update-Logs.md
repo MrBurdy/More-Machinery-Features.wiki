@@ -7,6 +7,7 @@ You will find here all versions, from the most modern to the most prehistoric.
 * Added: Cloning.
 * Added: new rooms for the Endless Dungeon.
 * Added: message every morning showing the number of days survived.
+* Added: message each time you discover a new biome.
 * Modification of the Digital Quarry: it now works by Dimension.
 * Modification of the structures: can be/locate. 
 
