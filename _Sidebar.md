@@ -70,7 +70,9 @@
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Horse-statics">Horse statics now visible</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Villagers-names">Villagers have names</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/death-message">Death message show coordinates</a><\li>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Beehive-and-Bee-Nest">Number of bees and the quantity of honey displayed when retrieving hives or nests</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Biome-message">Biome message</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Day-message">Day message</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Beehive-and-Bee-Nest">Items of the Bee nests and the Beehives have a better description.</a><\li>
 </details>
 
 <details>
