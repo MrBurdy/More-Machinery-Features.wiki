@@ -6,6 +6,7 @@ You will find here all versions, from the most modern to the most prehistoric.
 * Updated to be compatible with 1.18.2.
 * Added: Cloning.
 * Added: new rooms for the Endless Dungeon.
+* Added: message every morning showing the number of days survived.
 * Modification of the Digital Quarry: it now works by Dimension.
 * Modification of the structures: can be/locate. 
 
