@@ -67,16 +67,14 @@
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/New-recipes">New recipes</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Loot-modification">Loot modification</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Spawner-and-Silk-Touch">Spawner and Silk Touch</a><\li>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Horse-statics">Horse statics now visible</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Horse">Horse</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Villagers-names">Villagers have names</a><\li>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/death-message">Death message show coordinates</a><\li>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Biome-message">Biome message</a><\li>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Day-message">Day message</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Beehive-and-Bee-Nest">Items of the Bee nests and the Beehives have a better description.</a><\li>
 </details>
 
 <details>
 <summary><strong>Miscellaneous<\strong></summary>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Daily-Quests">Daily Quests</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Trapped-Barrel">Trapped Barrel</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Magic-Mirror">Magic Mirror</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Escape-Rope">Escape Rope</a><\li>
@@ -84,5 +82,8 @@
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Enchant-Reducer">Enchant Reducer</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Experience-bush">Experience Bush</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Dyed-Tool">Tools can be dyed</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/death-message">Death message show coordinates</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Biome-message">Biome message</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Day-message">Day message</a><\li>
 </details>
 </h3>
