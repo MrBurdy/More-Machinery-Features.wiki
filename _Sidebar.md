@@ -50,6 +50,13 @@
 <details>
 <summary><strong>Structures<\strong></summary>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Floating-Island">Floating Island</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Ship">Ship</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Stonehenge">Stonehenge</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Spider-Nest">Spider Nest</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Fallen-Tree">Fallen Tree</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Moai">Moai</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Fairy Ring">Fairy Ring</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Fairy Circle">Fairy Circle</a><\li>
 </details>
 
 <details>
