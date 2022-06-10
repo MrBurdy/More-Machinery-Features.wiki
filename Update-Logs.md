@@ -1,6 +1,28 @@
 
 You will find here all versions, from the most modern to the most prehistoric.
 
+## Update 1.4.6: (June 11, 2022)
+* Updated Resource Pack.
+* Updated to be compatible with 1.19.
+* Added the Ancient Scroll: Hammer.
+* Added structure: Ship.
+* Added structure: Stonehenge.
+* Added structure: Spider Nest.
+* Added structure: Fallen Tree.
+* Added structure: Moai.
+* Added structure: Fairy Ring.
+* Added structure: Fairy Circle.
+* Added: new rooms for the Endless Dungeon.
+* Modification of the boss rooms. (Endless Dungeon)
+* Added texture for: Advanced Crafting Table, Redstone Transmitter, Fluid Tank, Killer, Storage Drawers, Elevator, Mob Filter and Automatic Tree Farm.
+
+## Update 1.4.5: (May 24, 2022)
+* Updated Resource Pack.
+* Added 150 different Daily Quests.
+* Modification of the horses and how the baby gets the statics from both parents. (breeding of horses will be more interesting)
+* Fixed the problem that the message for horses was no longer displayed correctly
+* Fixed the craft of the Netherite forge was incorrect. (the Nether Star was missing and was replaced by a Netherite block)
+
 ## Update 1.4.4: (May 12, 2022)
 * Updated Resource Pack.
 * Updated to be compatible with 1.18.2.
