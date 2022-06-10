@@ -4,6 +4,7 @@ You will find here all versions, from the most modern to the most prehistoric.
 ## Update 1.4.6: (June 11, 2022)
 * Updated Resource Pack.
 * Updated to be compatible with 1.19.
+* Added the ability to fully translate the datapack and added French language support.
 * Added the Ancient Scroll: Hammer.
 * Added structure: Ship.
 * Added structure: Stonehenge.
