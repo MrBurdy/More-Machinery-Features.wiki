@@ -43,5 +43,10 @@ The equivalent of the sharpness enchantment, here is the formula to calculate th
 Available in 3 levels, this enchantment can be applied on the boots.
 It adds 5% more speed per level.
 
+<h3 align="center">Hammer</h3>
+
+Available in 3 levels, this enchantment can be applied on the pickaxe.
+This enchantment allows to mine at level one, 3x3x1 blocks. Level two allows to mine 3x3x2 blocks and level three 3x3x3 blocks.
+It is not compatible with "Veining".
 
 
