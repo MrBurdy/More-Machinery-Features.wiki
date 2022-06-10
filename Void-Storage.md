@@ -23,5 +23,3 @@ To create a ticket, go to your block and drop a paper.
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/31/bz7y.png"></p>
 
 Here's an example of design, I'm not very good in construction I'm waiting to see yours.
-
-⚠️ To remove your Void Storage, be on it and right click on it with a flint and steel.
