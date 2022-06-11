@@ -16,6 +16,7 @@ You will find here all versions, from the most modern to the most prehistoric.
 * Added: new rooms for the Endless Dungeon.
 * Modification of the boss rooms. (Endless Dungeon)
 * Added texture for: Advanced Crafting Table, Redstone Transmitter, Fluid Tank, Killer, Storage Drawers, Elevator, Mob Filter and Automatic Tree Farm.
+* Removed craft for the Sculk Sensor.
 
 ## Update 1.4.5: (May 24, 2022)
 * Updated Resource Pack.
