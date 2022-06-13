@@ -7,6 +7,6 @@
 In the first place, it will need to be supplied with saplings, it will store up to 12 saplings to be able to replant its trees.
 
 This machine will teleport its crops to the center of one of its sides. You can change this side by dropping a chest at it. 
-You can see where the items will be teleported by taking a chest in your hand.
+You can see where the items will be teleported by taking a hoe in your hand.
 
 To remove it, mine one of its blocks.
