@@ -1,6 +1,16 @@
 
 You will find here all versions, from the most modern to the most prehistoric.
 
+## Update 1.4.7: (June 14, 2022)
+* Updated Resource Pack.
+* Added textures for Automatic Fish Farm, Auto Feeder, Automatic Factory Farm and Digital Quarry
+* Added the ability to have any player's head.
+* Modification, you no longer need to have 'silk touch' to mine the ender chest.
+* Modification of the recipes book, it now has descriptions on how the machines work.
+* Removed some advancements.
+* Fixed the link in the chat to the Resource Pack was incorrect.
+* Fixed Storage Drawers did not give back the items anymore.
+
 ## Update 1.4.6: (June 11, 2022)
 * Updated Resource Pack.
 * Updated to be compatible with 1.19.
