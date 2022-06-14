@@ -82,6 +82,7 @@
 <details>
 <summary><strong>Miscellaneous<\strong></summary>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Daily-Quests">Daily Quests</a><\li>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Player-Head">Player Head</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Trapped-Barrel">Trapped Barrel</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Magic-Mirror">Magic Mirror</a><\li>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Escape-Rope">Escape Rope</a><\li>
