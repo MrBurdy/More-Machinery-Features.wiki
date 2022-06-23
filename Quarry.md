@@ -9,27 +9,27 @@ You will have to place it twice, the first time to register the place where it w
 It will mine everything except 'special blocks'. It will go down to the bottom, replacing the fluids with glass.
 <details>
 <summary>special blocks</summary>
-<li>bedrock<\li>
-<li>dropper<\li>
-<li>barrel<\li>
-<li>lodestone<\li>
-<li>spawner<\li>
-<li>furnace<\li>
-<li>infested_chiseled_stone_bricks<\li>
-<li>infested_cobblestone<\li>
-<li>infested_cracked_stone_bricks<\li>
-<li>infested_mossy_stone_bricks<\li>
-<li>infested_stone<\li>
-<li>infested_stone_bricks<\li>
-<li>end_gateway<\li>
-<li>end_portal<\li>
-<li>end_portal_frame<\li>
-<li>command_block<\li>
-<li>barrier<\li>
-<li>repeating_command_block<\li>
-<li>chain_command_block<\li>
-<li>structure_void<\li>
-<li>structure_block<\li>
+<li>bedrock
+<li>dropper
+<li>barrel
+<li>lodestone
+<li>spawner
+<li>furnace
+<li>infested_chiseled_stone_bricks
+<li>infested_cobblestone
+<li>infested_cracked_stone_bricks
+<li>infested_mossy_stone_bricks
+<li>infested_stone
+<li>infested_stone_bricks
+<li>end_gateway
+<li>end_portal
+<li>end_portal_frame
+<li>command_block
+<li>barrier
+<li>repeating_command_block
+<li>chain_command_block
+<li>structure_void
+<li>structure_block
 </details>
 
 Your quarry will have finished its mining work when under its block is a "special block" or if you destroy it manually by breaking its block.
