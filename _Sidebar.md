@@ -77,6 +77,7 @@
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Horse">Horse</a>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Villagers-names">Villagers have names</a>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Beehive-and-Bee-Nest">Items of the Bee nests and the Beehives have a better description.</a>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Waxed-copper-block">Using an axe on a waxed copper block gives back the honeycomb.</a>
 </details>
 
 <details>
