@@ -5,7 +5,8 @@
 <h2 align="center">Quarry</h2>
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/aa1p.png"></p>
 
-It will mine everything except 'special blocks'. It will go down to the very bottom with its 4 chests and 2 hoppers, replacing the fluids by glass
+You will have to place it twice, the first time to register the place where it will teleport its findings and the second time to the place where it will work. Place it in the advanced crafting table to reset it. 
+It will mine everything except 'special blocks'. It will go down to the bottom, replacing the fluids with glass.
 <details>
 <summary>special blocks</summary>
 <li>bedrock<\li>
@@ -31,8 +32,7 @@ It will mine everything except 'special blocks'. It will go down to the very bot
 <li>structure_block<\li>
 </details>
 
-Your Quarry will have finished mining when underneath its containers is a 'special block' or if you manually destroy it by breaking one of its containers.
-When it has broken, it will have to be reloaded with its containers in the [Advanced Crafting Table](https://github.com/MrBurdy/More-Machinery-Features/wiki/Advanced-Crafting-Table) to be able to reuse it, no matter how the objects are arranged.
+Your quarry will have finished its mining work when under its block is a "special block" or if you destroy it manually by breaking its block.
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/3w19.png"></p>
 You can choose between two enchantments for your Quarry, the first one is 'Silk Touch':
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/7fn9.png"></p>
