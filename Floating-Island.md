@@ -22,13 +22,3 @@ They will be composed of a house with a chest and a Vex or Phantom spawner.
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/20/17/ry36.png"></p>
 
 The treasure hidden in its chests will be random but will always contain an '[Ancient Scroll](https://github.com/MrBurdy/More-Machinery-Features/wiki/Ancient-Scroll)' and a '[special item](https://github.com/MrBurdy/More-Machinery-Features/wiki/Floating-Island-Items)'. 
-
-`/function mmaf:giveall:view`
-
-This cheat command will notify you when a new floating island is generated.
-At the same time, it will give you its coordinates and its theme.
-
-`/function mmaf:giveall:hidden`
-
-This command, on the contrary, will disable its notifications.
-
