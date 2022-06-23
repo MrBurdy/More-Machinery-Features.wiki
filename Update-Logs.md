@@ -1,6 +1,19 @@
 
 You will find here all versions, from the most modern to the most prehistoric.
 
+## Update 1.4.8: (June 24, 2022)
+* Updated Resource Pack.
+* Added: using an axe on a waxed copper block gives back the honeycomb.
+* Added command: /trigger MBhat, allows you to wear any object as a hat.
+* Added compatibility with Mangrove wood for ATF, AFF and Timber.
+* Major modification of the Quarry.
+* Modification of the craft of the ATF, it requires only one dropper instead of 9.
+* Adjustment of some effect of the Trapped Barrel.
+* Adjustment of the Recruiter, the power of his minions will now depend on the difficulty of the game.
+* Adjustment of the Ender-bowman, it has now only 5 health points.
+* Fixed Daily Quest "Go into the Nether".
+* Fixed ATF, when you drop a chest to change the teleportation side.
+
 ## Update 1.4.7: (June 14, 2022)
 * Updated Resource Pack.
 * Added textures for Automatic Fish Farm, Auto Feeder, Automatic Factory Farm and Digital Quarry
