@@ -78,6 +78,8 @@
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Villagers-names">Villagers have names</a>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Beehive-and-Bee-Nest">Items of the Bee nests and the Beehives have a better description.</a>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Waxed-copper-block">Using an axe on a waxed copper block gives back the honeycomb.</a>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Bucket-of-Axolotl">Bucket of Axolotl changes texture according to the texture of the axolotl.</a>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Totem-of-Undying">Totem of Undying now protects from falling into the void in the End.</a>
 </details>
 
 <details>
