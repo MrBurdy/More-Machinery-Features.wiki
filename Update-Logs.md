@@ -1,6 +1,13 @@
 
 You will find here all versions, from the most modern to the most prehistoric.
 
+## Update 1.4.9: (July 14, 2022)
+* Updated Resource Pack.
+* Added 50 new effects for the Trapped Barrel. (200 in total)
+* Added compatibility with Mushroom for ATF.
+* Modification of the Bucket of Axolotl: texture changes according to the texture of the axolotl.
+* Modification of the Totem of Undying: it now protects you from falling into the void in the End.
+
 ## Update 1.4.8: (June 24, 2022)
 * Updated Resource Pack.
 * Added: using an axe on a waxed copper block gives back the honeycomb.
