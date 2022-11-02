@@ -72,15 +72,7 @@
 <summary><strong>Vanilla improvements</summary>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Vanilla-Tweaks">Vanilla Tweaks</a>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Customizable-Armor-Stand">Customizable Armor Stand</a>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/New-recipes">New recipes</a>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Loot-modification">Loot modification</a>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Spawner-and-Silk-Touch">Spawner and Silk Touch</a>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Horse">Horse</a>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Villagers-names">Villagers have names</a>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Beehive-and-Bee-Nest">Items of the Bee nests and the Beehives have a better description.</a>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Waxed-copper-block">Using an axe on a waxed copper block gives back the honeycomb.</a>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Bucket-of-Axolotl">Bucket of Axolotl changes texture according to the texture of the axolotl.</a>
-<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Totem-of-Undying">Totem of Undying now protects from falling into the void in the End.</a>
 </details>
 
 <details>
