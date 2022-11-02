@@ -2,6 +2,8 @@
 
 * Using an axe on a waxed copper block gives back the honeycomb.
 
+* Dispenser can place all the blocks and can mine blocks if it has the right tool.
+
 * 'Silk Touch' enchantment allows to collect the 'spawner'.
 <p align="left"><img width="319" height="164" src="https://www.zupimages.net/up/20/15/mcs8.png"></p>
 
