@@ -1,6 +1,15 @@
 
 You will find here all versions, from the most modern to the most prehistoric.
 
+## Update 1.5.0: (November 02, 2022)
+* Updated Resource Pack.
+* Modification of the Dispenser: it can now place all the blocks of the game.
+* Modification of the Dispenser: it can now mine blocks if it has the right tool.
+* The Cobbled Deepslate and the Blackstone, can now be used in the following crafts: Observer, Piston, Dispenser, Dropper, Lever, Diorite, Andesite.
+* Fixed the "Teleporter" and "Boss" rooms in the Endless Dungeon could be generated incorrectly when the render distance was set to minimum.
+* Fixed the Tresor Finder doesn't support the new height of the world.
+* Fixed in the Mining and Sea World dimensions, lava lakes replaced the bedrock.
+
 ## Update 1.4.9: (July 14, 2022)
 * Updated Resource Pack.
 * Added 50 new effects for the Trapped Barrel. (200 in total)
