@@ -40,6 +40,7 @@ It will teleport to the main island.
 
 <p align="left"><img width="319" height="164" src="https://www.zupimages.net/up/21/41/htqf.png"></p>
 
+* Cobbled Deepslate and the Blackstone, can now be used in the following crafts: Observer, Piston, Dispenser, Dropper, Lever, Diorite, Andesite.
 
 * <h3 align="left">Loot modification:</h3>
 
