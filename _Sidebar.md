@@ -70,6 +70,7 @@
 
 <details>
 <summary><strong>Vanilla improvements</summary>
+<li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Vanilla-Tweaks">Vanilla Tweaks</a>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Customizable-Armor-Stand">Customizable Armor Stand</a>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/New-recipes">New recipes</a>
 <li><a href="https://github.com/MrBurdy/More-Machinery-Features/wiki/Loot-modification">Loot modification</a>
