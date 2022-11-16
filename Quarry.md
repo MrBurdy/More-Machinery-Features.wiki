@@ -34,9 +34,9 @@ It will mine everything except 'special blocks'. It will go down to the bottom, 
 
 Your quarry will have finished its mining work when under its block is a "special block" or if you destroy it manually by breaking its block.
 You can choose between two enchantments for your Quarry, the first one is 'Silk Touch':
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/7fn9.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/22/46/ym8s.png"></p>
 The book contains the 'Silk Touch' enchantment, this enchantment will allow you to recover minerals as with the Silk Touch enchantment of the same name.
 
 The second enchantment is named 'Fortune III':
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/33/6f4d.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/22/46/p3pl.png"></p>
 The book contains the enchantment 'Fortune III', this enchantment allows you to have more loot when you mine an ore.
