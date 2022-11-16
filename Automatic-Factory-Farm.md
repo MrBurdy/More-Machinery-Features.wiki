@@ -20,7 +20,7 @@ This machine also enables the harvesting of melons, pumpkins, cactus and sugar c
 <p>The machine will teleport its crop to the center of one of its sides. You can change this side by dropping a chest on it until it is comfortable for you. To get your machine back, break the center block.</p>
 
 <p>A small but useful option is to add fences, torches and gates directly to your farm to protect it:</p>
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/isb6.png"></p>
+<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/22/46/z9em.png"></p>
 
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/19/08/poc4.png"></p>
 ⚠️You can use any type of wood.
