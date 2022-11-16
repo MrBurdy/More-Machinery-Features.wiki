@@ -33,7 +33,6 @@ It will mine everything except 'special blocks'. It will go down to the bottom, 
 </details>
 
 Your quarry will have finished its mining work when under its block is a "special block" or if you destroy it manually by breaking its block.
-<p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/3w19.png"></p>
 You can choose between two enchantments for your Quarry, the first one is 'Silk Touch':
 <p align="center"><img width="479" height="246" src="https://www.zupimages.net/up/21/05/7fn9.png"></p>
 The book contains the 'Silk Touch' enchantment, this enchantment will allow you to recover minerals as with the Silk Touch enchantment of the same name.
